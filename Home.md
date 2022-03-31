@@ -9,7 +9,7 @@
 4. Arbitrator + board: [Sergey Duyunov](https://t.me/SID103)
 5. Jelly: [Сергей Никульников](https://github.com/TR1LLO), [Егор Афонин](https://t.me/jeegor)
 6. Player+corral: [Алиса Ширенина](https://t.me/Kimariaa), [Евгений Гореленко](https://t.me/old_toy)
-7. Level design: [Артем Сафронов]() ??? где ты? найдись!!! не нашелся 
+7. Level design: [Артем Сафронов](https://t.me/MartynovNikolay) как я понят в телеге он Николай
 8. Game design: [Антон Непокрытов](https://t.me/funightmare), [Василий Spirit Vessel](https://t.me/Spirit_Vessel)
 
 
