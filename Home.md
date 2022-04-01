@@ -1,3 +1,5 @@
+# [Game design document](https://docs.google.com/document/d/1doLrchzHsNRVFwN5x1s1Iq4_VIJQBk8Nq4bv60dpXEw/edit)
+
 # Разбиение по ролям:
 
 # Project owner - [Арсений Авилов](https://t.me/arsen1ya), CTO - [Viacheslav Ivanchenko](https://t.me/vivacheslav)
